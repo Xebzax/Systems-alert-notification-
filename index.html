@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>System Alerts — mngti apple ke</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0B5FFF;--border:#e5e7eb;--bg:#F5F6FA}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);font-family:Inter;color:#111}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;background:#fff;border-bottom:1px solid var(--border)}
+.layout{display:flex;max-width:1100px;margin:28px auto;padding:0 20px;gap:24px}
+.sidebar{width:260px;padding:18px;background:#fff;border:1px solid var(--border);border-radius:10px}
+.content{flex:1}
+.page-title{font-family:Poppins;font-size:20px;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:18px}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #f3f4f6}
+.field{margin-bottom:12px}
+.input{padding:10px;border-radius:8px;border:1px solid #d1d5db}
+.btn{padding:10px 14px;background:var(--primary);color:#fff;border-radius:8px;border:none}
+.small{font-size:13px;color:#6B7280}
+</style>
+</head>
+<body>
+<header class="header"><div style="display:flex;align-items:center;gap:12px"><div style="width:36px;height:48px;background:#111;border-radius:8px"></div><div style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span> <span style="color:#6B7280">ke</span></div></div><div>Admin</div></header>
+
+<div class="layout">
+  <aside class="sidebar"><nav><a href="#">System Tools</a><a href="#" style="font-weight:600;color:var(--primary)">Alerts</a></nav></aside>
+
+  <main class="content">
+    <div class="page-title">System Alerts & Notifications</div>
+
+    <div class="card">
+      <div class="toggle-row"><div><strong>Critical Alerts</strong><div class="small">Notify admin for critical failures</div></div><div><input type="checkbox" checked/></div></div>
+      <div class="toggle-row"><div><strong>Low Stock Alerts</strong><div class="small">Notify when product stock is low</div></div><div><input type="checkbox" checked/></div></div>
+      <div class="toggle-row"><div><strong>Payment Failure Alerts</strong><div class="small">Notify on payment errors</div></div><div><input type="checkbox" checked/></div></div>
+    </div>
+
+    <div class="card">
+      <strong>Alert Channels</strong>
+      <div style="display:flex;gap:12px;margin-top:12px">
+        <label><input type="checkbox" checked/> Email</label>
+        <label><input type="checkbox" checked/> SMS</label>
+        <label><input type="checkbox" /> Push</label>
+      </div>
+
+      <div style="margin-top:12px"><label class="small">Low Stock Threshold (global)</label><input class="input" type="number" value="5" /></div>
+
+      <div style="display:flex;justify-content:flex-end;margin-top:12px"><button class="btn">Save</button></div>
+    </div>
+  </main>
+</div>
+</body>
+</html>
